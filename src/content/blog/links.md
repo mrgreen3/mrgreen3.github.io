@@ -10,13 +10,11 @@ Useful resources and links related to Linux, ArchBang, and system administration
 
 Essential software for Linux workflow:
 
-- **[sway](https://swaywm.org)** — Tiling Wayland compositor. Minimal, powerful window manager for X11/Wayland.
+- **[MangoWC](https://mangowm.github.io)** — Lightweight Wayland compositor. Tiling, scroller and floating layouts; what ArchBang runs.
 
-- **[alacritty](https://github.com/alacritty/alacritty)** — GPU-accelerated terminal emulator. Fast, simple, cross-platform.
+- **[Noctalia](https://github.com/noctalia-dev/noctalia)** — Sleek, customisable Wayland desktop shell. Bar, launcher, notifications in one.
 
 - **[neovim](https://neovim.io)** — Hyperextensible Vim-based text editor. Modern, scriptable, fast.
-
-- **[fish](https://fishshell.com)** — User-friendly command line shell. Smart completions and syntax highlighting.
 
 - **[fzf](https://github.com/junegunn/fzf)** — Fuzzy finder for command line. Search files, history, processes quickly.
 
@@ -25,8 +23,6 @@ Essential software for Linux workflow:
 Connect with Linux and ArchBang communities:
 
 - **[r/archlinux](https://reddit.com/r/archlinux)** — Official Arch Linux subreddit. Ask questions, share setups, get help.
-
-- **[r/swaywm](https://reddit.com/r/swaywm)** — Sway window manager community. Discussion, tips, rice screenshots.
 
 - **[Arch Linux Forums](https://bbs.archlinux.org)** — Official support and discussion forums.
 
@@ -44,6 +40,6 @@ Guides, documentation, and learning materials:
 
 ---
 
-**Last updated:** 2026-05-23
+**Last updated:** 2026-11-29
 
 *This page is actively maintained. Found a great resource? Open an issue or let me know!*
