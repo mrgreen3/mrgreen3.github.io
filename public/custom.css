@@ -55,7 +55,7 @@ body {
 }
 
 .container {
-  max-width: 920px;
+  max-width: 1200px;
 }
 
 @media (max-width: 899px) {
@@ -118,3 +118,4 @@ pre {
 }
 
 img { height: auto; }
+.footer__inner { width: 100%; }
