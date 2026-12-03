@@ -3,7 +3,7 @@ title: "ArchBang Isn't Dead, It's Going Seasonal"
 date: "2026-12-03"
 slug: "archbang-going-seasonal"
 tags: ["archbang", "linux"]
-draft: true
+draft: false
 ---
 
 Short answer first: ArchBang isn't going anywhere. It's slowing down.
