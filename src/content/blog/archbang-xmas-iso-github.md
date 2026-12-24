@@ -5,6 +5,8 @@ slug: "archbang-xmas-iso-github"
 tags: ["archbang", "linux"]
 ---
 
+**Update, 24 December:** the ISO is now on [SourceForge](https://sourceforge.net/projects/archbang/files/ArchBANG/), and I've removed it from GitHub. Download it there. The rest of this post is how things stood on the 21st.
+
 The new ArchBang Xmas ISO is out. It's not on SourceForge, and that's not my choice.
 
 ## The ISO
@@ -25,8 +27,7 @@ So the new ISO can't go up there yet.
 
 GitHub allows up to 2 GiB per release asset, so I put it there as a pre-release. Claude did the upload with `gh` and made the checksum file. Where it lives was my call.
 
-- **Release page:** <https://github.com/mrgreen3/archbang/releases/tag/xmas-201226>
-- **ISO:** <https://github.com/mrgreen3/archbang/releases/download/xmas-201226/archbang-xmas-201226-x86_64.iso>
+- **Download:** <https://sourceforge.net/projects/archbang/files/ArchBANG/>
 - **SHA-256:** `2321df8276e0d1e9bd94374a9f3abdbba8ef165d61f0bd16df1671d15da86334`
 
 Check it before you write it to a stick:
