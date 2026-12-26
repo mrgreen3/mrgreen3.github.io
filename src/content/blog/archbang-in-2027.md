@@ -14,7 +14,7 @@ Earlier this month I wrote about [ArchBang going seasonal](/archbang-going-seaso
 
 I've produced ISOs weekly for as long as I can remember, and I've been proud of that. Giving it up isn't something I'm happy about.
 
-The winter release now stays put until March. It'll be strange not building another one next week.
+The winter release now stays put until March. One more ISO next week, and that's it for 2026. It'll be strange when the week after comes round and there's nothing to build.
 
 ## The Ground Again
 
